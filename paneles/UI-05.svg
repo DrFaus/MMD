@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="780" viewBox="0 0 1280 780">
+<rect x="0" y="0" width="1280" height="780" rx="0" fill="#F5F7FA"/>
+<rect x="0" y="0" width="1280" height="38" rx="0" fill="#172D46"/>
+<text x="22" y="25" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#FFF" font-weight="650" text-anchor="start">MMD  /  Conciliación bancaria</text>
+<text x="1234" y="25" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#CBD5E1" font-weight="450" text-anchor="end">—     □     ×</text>
+<rect x="0" y="38" width="1280" height="112" rx="0" fill="#FFFFFF"/>
+<text x="28" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" fill="#233447" font-weight="700" text-anchor="start">Conciliación bancaria</text>
+<text x="29" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B" font-weight="400" text-anchor="start">Python procesa · SQLite conserva · Excel informa</text>
+<text x="30" y="133" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#233447" font-weight="650" text-anchor="start">Periodo de ventas</text>
+<rect x="155" y="111" width="140" height="33" rx="4" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<text x="167" y="132.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#233447" font-weight="400" text-anchor="start">2026-10  ▾</text>
+<rect x="310" y="111" width="110" height="33" rx="5" fill="#F8FAFC" stroke="#D8E1E9" stroke-width="1"/>
+<text x="365.0" y="132.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#183153" font-weight="650" text-anchor="middle">Actualizar</text>
+<rect x="1095" y="111" width="151" height="33" rx="5" fill="#F8FAFC" stroke="#D8E1E9" stroke-width="1"/>
+<text x="1170.5" y="132.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#183153" font-weight="650" text-anchor="middle">Respaldar base</text>
+<rect x="0" y="150" width="1280" height="40" rx="0" fill="#EEF3F8"/>
+<text x="28" y="176" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#46617C" font-weight="400" text-anchor="start">Cobros: 12    |    Propuestas: 5    |    Aprobados: 2    |    Sin propuesta: 6    |    Importe cero: 1</text>
+<rect x="18" y="191" width="1244" height="528" rx="6" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<rect x="31" y="202" width="95" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="78.5" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Inicio</text>
+<rect x="131" y="202" width="95" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="178.5" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Cobros</text>
+<rect x="231" y="202" width="100" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="281.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Tarjetas</text>
+<rect x="336" y="202" width="92" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="382.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Grupos</text>
+<rect x="433" y="202" width="103" height="40" rx="4" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<text x="484.5" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#183153" font-weight="650" text-anchor="middle">Efectivo</text>
+<rect x="434" y="238" width="101" height="4" rx="0" fill="#356B92"/>
+<rect x="541" y="202" width="158" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="620.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Transferencias</text>
+<rect x="704" y="202" width="112" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="760.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Historial</text>
+<rect x="821" y="202" width="107" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="874.5" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Periodos</text>
+<rect x="933" y="202" width="87" height="40" rx="4" fill="#E7EDF2" stroke="#D8E1E9" stroke-width="1"/>
+<text x="976.5" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#566D80" font-weight="450" text-anchor="middle">Excel</text>
+<text x="1238" y="751" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#64748B" font-weight="400" text-anchor="end">Boceto de referencia  •  información ficticia  •  no es una captura del software</text>
+<rect x="0" y="763" width="1280" height="17" rx="0" fill="#EDF1F5"/>
+<rect x="42" y="258" width="1196" height="33" rx="5" fill="#FFF5E8"/>
+<text x="56" y="279" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94641B" font-weight="500" text-anchor="start">El banco no identifica sucursal de origen: toda vinculación requiere revisión manual.</text>
+<text x="42" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#183153" font-weight="650" text-anchor="start">Cortes de caja</text>
+<rect x="42" y="324" width="1196" height="97" rx="3" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<rect x="42" y="324" width="1196" height="33" rx="0" fill="#EBF1F6"/>
+<text x="52" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Fecha corte</text>
+<text x="217" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Sucursal</text>
+<path d="M207,324 L207,421" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="457" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">A depositar</text>
+<path d="M447,324 L447,421" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="632" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Vinculado</text>
+<path d="M622,324 L622,421" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="802" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Pendiente</text>
+<path d="M792,324 L792,421" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="982" y="347" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Situación</text>
+<path d="M972,324 L972,421" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<path d="M42,357 L1238,357" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<rect x="43" y="358" width="1194" height="31" rx="0" fill="#E7F0F8"/>
+<text x="52" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">2026-10-28</text>
+<text x="217" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">Sucursal A</text>
+<text x="457" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$4,800.00</text>
+<text x="632" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$2,800.00</text>
+<text x="802" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$2,000.00</text>
+<text x="982" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#42647E" font-weight="500" text-anchor="start">Parcial</text>
+<path d="M42,389 L1238,389" fill="none" stroke="#E8EDF1" stroke-width="1"/>
+<text x="52" y="409.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">2026-10-29</text>
+<text x="217" y="409.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">Sucursal B</text>
+<text x="457" y="409.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$3,950.00</text>
+<text x="632" y="409.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$0.00</text>
+<text x="802" y="409.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$3,950.00</text>
+<text x="982" y="409.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#42647E" font-weight="500" text-anchor="start">Pendiente</text>
+<text x="42" y="453" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#183153" font-weight="650" text-anchor="start">Depósitos bancarios elegibles del corte seleccionado</text>
+<rect x="42" y="463" width="1196" height="94" rx="3" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<rect x="42" y="463" width="1196" height="32" rx="0" fill="#EBF1F6"/>
+<text x="52" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Fecha banco</text>
+<text x="222" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Depósito</text>
+<path d="M212,463 L212,557" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="407" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Disponible</text>
+<path d="M397,463 L397,557" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="597" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Concepto</text>
+<path d="M587,463 L587,557" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="1002" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">ID movimiento</text>
+<path d="M992,463 L992,557" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<path d="M42,495 L1238,495" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<rect x="43" y="496" width="1194" height="30" rx="0" fill="#E7F0F8"/>
+<text x="52" y="514.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">2026-10-29</text>
+<text x="222" y="514.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$2,000.00</text>
+<text x="407" y="514.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$2,000.00</text>
+<text x="597" y="514.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">Depósito de efectivo</text>
+<text x="1002" y="514.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#42647E" font-weight="500" text-anchor="start">DEMO-BE002</text>
+<path d="M42,526 L1238,526" fill="none" stroke="#E8EDF1" stroke-width="1"/>
+<text x="52" y="545.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">2026-10-30</text>
+<text x="222" y="545.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$4,000.00</text>
+<text x="407" y="545.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$4,000.00</text>
+<text x="597" y="545.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">Depósito de efectivo</text>
+<text x="1002" y="545.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#42647E" font-weight="500" text-anchor="start">DEMO-BE003</text>
+<text x="42" y="588" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#183153" font-weight="650" text-anchor="start">Depósitos ya vinculados al corte</text>
+<rect x="42" y="598" width="1196" height="61" rx="3" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<rect x="42" y="598" width="1196" height="31" rx="0" fill="#EBF1F6"/>
+<text x="52" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Fecha banco</text>
+<text x="222" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Importe vinculado</text>
+<path d="M212,598 L212,659" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="442" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">Folio / evidencia</text>
+<path d="M432,598 L432,659" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<text x="927" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#183153" font-weight="650" text-anchor="start">ID movimiento</text>
+<path d="M917,598 L917,659" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<path d="M42,629 L1238,629" fill="none" stroke="#D8E1E9" stroke-width="1"/>
+<rect x="43" y="630" width="1194" height="29" rx="0" fill="#E7F0F8"/>
+<text x="52" y="648.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">2026-10-29</text>
+<text x="222" y="648.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">$2,800.00</text>
+<text x="442" y="648.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#233447" font-weight="500" text-anchor="start">RECIBO-DEMO-19</text>
+<text x="927" y="648.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#42647E" font-weight="500" text-anchor="start">DEMO-BE001</text>
+<text x="43" y="703" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#233447" font-weight="650" text-anchor="start">Importe:</text>
+<rect x="107" y="681" width="140" height="34" rx="4" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<text x="119" y="703.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#233447" font-weight="400" text-anchor="start">2000.00</text>
+<text x="263" y="703" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#233447" font-weight="650" text-anchor="start">Folio / justificación:</text>
+<rect x="402" y="681" width="349" height="34" rx="4" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="1"/>
+<text x="414" y="703.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#233447" font-weight="400" text-anchor="start">Comprobante revisado</text>
+<rect x="774" y="681" width="130" height="34" rx="5" fill="#176B52" stroke="#176B52" stroke-width="1"/>
+<text x="839.0" y="703.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#FFF" font-weight="650" text-anchor="middle">Vincular</text>
+<rect x="915" y="681" width="190" height="34" rx="5" fill="#F8FAFC" stroke="#D8E1E9" stroke-width="1"/>
+<text x="1010.0" y="703.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#183153" font-weight="650" text-anchor="middle">Retirar vínculo</text>
+</svg>
